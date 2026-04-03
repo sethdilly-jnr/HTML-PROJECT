@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+   <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header, section, footer {
+            padding: 40px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        header {
+            background: #fff;
+        }
+
+        .logo {
+            font-weight: bold;
+        }
+
+        .hero h1 {
+            font-size: 32px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-right: 10px;
+            padding: 10px 15px;
+            border: 1px solid #000;
+            text-decoration: none;
+            color: black;
+        }
+
+        .media-box {
+            width: 100%;
+            height: 300px;
+            background:;
+            border-radius: 5px;
+            display: flex;
+            justify-content: left;
+            align-items: left;
+            color:;
+            font-size: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #fff;
+        }
+
+        table, th, td {
+            border: 1px solid #999;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        form input, form select, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background: #fff;
+        }
+    </style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar System Data</title>
+  
+</head>
+<body>
+
+<header>
+    <div class="header">
+        <img 
+            src="https://cdn-icons-png.flaticon.com/128/3924/3924437.png" 
+            alt="Solar logo"
+            class="logo-image"
+            width="90"
+            height="90">
+    </div>
+</header>
+
+<section class="hero">
+    <h1>Explore Our Solar System Through Data</h1>
+    <p>
+        Understand the planets not just by name, but by measurable facts.
+        From size and mass to gravity and density, this page breaks down
+        the solar system in a clear, data-driven way.
+    </p>
+    <a href="#" class="btn">Explore the data</a>
+    <a href="#" class="btn">Contact us</a>
+</section>
+
+<section>
+    <h2>How Planetary Data Helps Us Understand Space</h2>
+    <p>
+        Planetary science goes beyond images. Comparing mass, diameter,
+        gravity, and density, we gain insight into how planets form,
+        behave, and interact within the solar system.
+    </p>
+
+    <div class="media-box">
+        <figure class="video-container">
+            <video src="https://media.istockphoto.com/id/1673970797/video/sun-and-planets-of-the-solar-system-animation.mp4?s=mp4-640x640-is&k=20&c=g_1t-Jb1B_pAoD2yNd9LrEhzfVnUk2OciopCsbOtZJU=" 
+                class="video"
+                controls 
+                muted 
+                loop 
+                autoplay 
+                width="500" 
+                height="300">
+            </video>
+            <figcaption class="video-caption">Planetary Data</figcaption>
+        </figure>
+    </div>
+</section>
+
+<section>
+    <h2>Visualizing the Differences Between Planets</h2>
+    <p>
+        Each planet in our solar system has unique physical characteristics.
+        Visual comparisons help highlight how vastly different terrestrial
+        planets are from gas giants and ice giants.
+    </p>
+
+    <div class="media-box">
+        <img src="https://hundredsofworlds.wordpress.com/wp-content/uploads/2017/08/solar-system-scale-sizes.jpg?w=768&h=432"
+        alt="Planets of the solar system"
+        class="planet-image"
+        width="500" 
+        height="300">
+    </div>
+</section>
+
+<section>
+    <h2>Planetary Facts at a Glance</h2>
+    <p>
+        Below is a comparative table of major planets in our solar system.
+    </p>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Mass (10²⁴kg)</th>
+            <th>Diameter (km)</th>
+            <th>Density (kg/m³)</th>
+            <th>Gravity (m/s²)</th>
+        </tr>
+        <tr><td>Mercury</td><td>0.330</td><td>4,879</td><td>5427</td><td>3.7</td></tr>
+        <tr><td>Venus</td><td>4.87</td><td>12,104</td><td>5243</td><td>8.9</td></tr>
+        <tr><td>Earth</td><td>5.97</td><td>12,742</td><td>5514</td><td>9.8</td></tr>
+        <tr><td>Mars</td><td>0.642</td><td>6,779</td><td>3933</td><td>3.7</td></tr>
+        <tr><td>Jupiter</td><td>1898</td><td>139,820</td><td>1326</td><td>24.8</td></tr>
+        <tr><td>Saturn</td><td>568</td><td>116,460</td><td>687</td><td>10.4</td></tr>
+        <tr><td>Uranus</td><td>86.8</td><td>50,724</td><td>1271</td><td>8.7</td></tr>
+        <tr><td>Neptune</td><td>102</td><td>49,244</td><td>1638</td><td>11.0</td></tr>
+        <tr><td>Pluto</td><td>0.0146</td><td>2,377</td><td>1850</td><td>0.62</td></tr>
+    </table>
+</section>
+
+<section>
+    <h2>Have Questions About Planetary Science?</h2>
+
+    <form>
+        <label for="name">Name*</label><br>
+        <input type="text" placeholder="TSAcademy" required>
+      
+        <label for="email">Email*</label><br>
+        <input type="email" placeholder="exampl@gmail.com" required>
+
+        <label for="city">City*</label><br>
+            <select id="city" name="city" required>
+                <option value="">Select City</option>
+                <option>Wuse</option>
+                <option>Garki</option>
+                <option>Maitama</option>
+                <option>Asokoro</option>
+                <option>Gwarinpa</option>
+                <option>Kubwa</option>
+                <option>Lugbe</option>
+                <option>Jabi</option>
+                <option>Utako</option>
+                <option>Life Camp</option>
+            </select>
+            <br><br>
+        <label for="tel">Contact*</label><br>
+        <input type="tel" placeholder="+2340 000 0000">
+
+        <label for="messages">Message*</label><br>
+        <textarea name="message" id="message" rows="10" cols="50"placeholder="Enter your message" maxlength="100" required></textarea><br>
+
+      <p><h3>How should we contact you?</h3></p>
+        <label><input type="radio" name="contact"> Phone</label>
+        <label><input type="radio" name="contact"> Email</label>
+
+        <p><h3>How did you hear about us?</h3></p>
+        <label><input type="checkbox"> Friend</label>
+        <label><input type="checkbox"> TS Academy</label>
+        <label><input type="checkbox"> Others</label>
+        <br><br>
+
+
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<footer>
+    <h3>About</h3>
+    <ul>
+        <li>Planetary Facts</li>
+        <li>Gallery</li>
+        <li>World Records</li>
+        <li>Guides</li>
+    </ul>
+
+    <p>©2026 Dilly Seth All rights reserved</p>
+    <p>Privacy & Policy | Terms & Condition</p>
+</footer>
+
+</body>
+</html>
